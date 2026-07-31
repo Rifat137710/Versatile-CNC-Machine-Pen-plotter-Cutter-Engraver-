@@ -4,7 +4,6 @@
 **Institution:** Department of EEE, Bangladesh University of Engineering and Technology (BUET)
 **Section:** C1 | **Group:** 01
 **Full report:** [`EEE318_Project_Report_Group_01.pdf`](EEE318_Project_Report_Group_01.pdf)
-**Demo video:** https://youtu.be/5k_nW82i6Uk
 
 ---
 
